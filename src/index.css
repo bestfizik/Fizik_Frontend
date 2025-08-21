@@ -1,0 +1,10 @@
+.list li.done h4 {
+  text-decoration: line-through;
+  color: #2ecc71;  /* yorqin yashil */
+  font-weight: 500;
+  transition: all 0.3s ease-in-out;
+}
+
+.list li h4 {
+  color: #333; /* bajarilmagan odatiy qora */
+}
